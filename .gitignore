@@ -1,0 +1,40 @@
+# Local environments and Python artifacts
+/.conda/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime state, local smoke-test databases, and evaluation artifacts
+/data/local/
+/.eval-output/
+/.release-artifacts/
+/data/evaluation/*.json
+/chroma/
+/.model-cache/
+*.onnx
+*.onnx.data
+*.safetensors
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

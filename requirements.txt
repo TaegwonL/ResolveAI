@@ -1,0 +1,9 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+SQLAlchemy==2.0.58
+pydantic==2.14.4
+chromadb==1.5.9
+anyio==4.16.0
+# Shared by classification, optional draft transport, and ASGI tests.
+httpx==0.29.0
+pytest==9.2.0

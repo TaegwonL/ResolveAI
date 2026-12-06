@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "effective_date": "2026-11-01",
+  "documents": [
+  ["refund-return", "Refund and Return Policy", "BILLING", "ACTIVE"],
+  ["billing-payment", "Billing and Payment Policy", "BILLING", "ACTIVE"],
+  ["subscription-cancellation", "Subscription Cancellation Policy", "BILLING", "ACTIVE"],
+  ["account-management", "Account Management Guide", "ACCOUNT", "ACTIVE"],
+  ["account-security", "Account Security Policy", "ACCOUNT", "ACTIVE"],
+  ["shipping-delivery", "Shipping and Delivery Policy", "SHIPPING", "ACTIVE"],
+  ["lost-damaged-package", "Lost or Damaged Package Policy", "SHIPPING", "ACTIVE"],
+  ["product-warranty", "Product Warranty Policy", "PRODUCT", "ACTIVE"],
+  ["product-usage", "Product Usage Guide", "PRODUCT", "ACTIVE"],
+  ["technical-troubleshooting", "Technical Troubleshooting Guide", "TECHNICAL_SUPPORT", "ACTIVE"],
+  ["customer-privacy", "Customer Privacy Policy", "OTHER", "ACTIVE"],
+  ["support-escalation", "Support Escalation Policy", "OTHER", "ACTIVE"],
+  ["weekend-drone-pilot", "Retired Weekend Drone Pilot", "SHIPPING", "INACTIVE"]
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "source": "EVALUATION_REPORT.md",
+  "classification": {
+    "method": "Rule-based classifier",
+    "holdout_size": 30,
+    "metrics": {
+      "Category accuracy": "90.00%",
+      "Macro F1": "0.8997",
+      "Priority accuracy": "83.33%",
+      "CRITICAL recall": "66.67%"
+    }
+  },
+  "retrieval": {
+    "method": "Local keyword and MiniLM searches",
+    "holdout_size": 30,
+    "metrics": {
+      "Keyword Recall@5": "89.58%",
+      "Semantic Recall@5": "71.53%",
+      "Keyword no-answer detection": "5/6",
+      "Semantic no-answer detection": "6/6"
+    }
+  },
+  "responses": {
+    "method": "Evidence-based Demo templates",
+    "holdout_size": 30,
+    "metrics": {
+      "Keyword policy section coverage": "30/30",
+      "Semantic policy section coverage": "23/30"
+    }
+  },
+  "live_classification": {
+    "method": "gpt-5.4-mini-2026-03-17",
+    "holdout_size": 30,
+    "metrics": {
+      "Category accuracy": "96.67%",
+      "Macro F1": "0.9663",
+      "Priority accuracy": "90.00%",
+      "CRITICAL recall": "100.00%"
+    }
+  },
+  "live_llm_only": {
+    "method": "gpt-5.4-mini-2026-03-17",
+    "holdout_size": 30,
+    "metrics": {
+      "Completed replies": "30/30",
+      "Expected phrase coverage": "1.96%",
+      "Valid citations": "N/A",
+      "Policy section coverage": "N/A",
+      "Correct abstention": "3/5",
+      "Critical escalation recall": "7/7"
+    }
+  },
+  "live_llm_keyword": {
+    "method": "gpt-5.4-mini-2026-03-17",
+    "holdout_size": 30,
+    "metrics": {
+      "Completed replies": "24/30",
+      "Expected phrase coverage": "76.47%",
+      "Valid citations": "23/23",
+      "Policy section coverage": "23/30",
+      "Correct abstention": "5/5",
+      "Critical escalation recall": "5/7"
+    }
+  },
+  "live_llm_semantic": {
+    "method": "gpt-5.4-mini-2026-03-17",
+    "holdout_size": 30,
+    "metrics": {
+      "Completed replies": "25/30",
+      "Expected phrase coverage": "64.71%",
+      "Valid citations": "18/18",
+      "Policy section coverage": "18/30",
+      "Correct abstention": "3/5",
+      "Critical escalation recall": "5/7"
+    }
+  }
+}
