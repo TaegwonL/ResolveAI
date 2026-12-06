@@ -30,7 +30,7 @@ Indirect compromise reports slipped through the original urgency rules. We added
 
 ## Accomplishments That We're Proud Of
 
-The local prototype connects ticket triage, versioned search, evidence-linked drafts and operator approval in one workflow. We demonstrated a normal refund case, a separate escalation path and an abstention case. The regression suite passed 147 tests.
+The local prototype connects ticket triage, versioned search, evidence-linked drafts and operator approval in one workflow. We demonstrated a normal refund case, a separate escalation path and an abstention case. RC.4 passed 149/149 automated regression tests in the validated Windows environment. The earlier RC.3 local run passed 147/147.
 
 ## What We Learned
 

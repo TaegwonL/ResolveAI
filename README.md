@@ -25,7 +25,14 @@ Version **1.0.0-rc.4** is a local, single-user prototype. The browser uses HTML,
 
 ## Quick start on Windows
 
-Open PowerShell in a checkout of this repository or at the root of the extracted source ZIP. Authorized collaborators can clone the private repository with `git clone https://github.com/TaegwonL/ResolveAI.git`. Conda and Python 3.12 are required. The local verification used Conda 26.9.4 and Python 3.12.16.
+Clone the repository from GitHub and open it in PowerShell.
+
+```powershell
+git clone https://github.com/TaegwonL/ResolveAI.git
+cd ResolveAI
+```
+
+If you downloaded the source ZIP, extract it and open PowerShell at the extracted root. Conda and Python 3.12 are required. The local verification used Conda 26.9.4 and Python 3.12.16.
 
 ```powershell
 $resolveaiConda = (Get-Command conda.exe -ErrorAction SilentlyContinue).Source
